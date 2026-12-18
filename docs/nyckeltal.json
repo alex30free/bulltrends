@@ -1,7 +1,7 @@
 {
-  "uppdaterad": "2026-12-12",
-  "senaste_kurs_datum": "2026-12-11",
-  "senaste_kurs": 1150.33,
+  "uppdaterad": "2026-12-18",
+  "senaste_kurs_datum": "2026-12-18",
+  "senaste_kurs": 1155.51,
   "trender": {
     "2002–2007": {
       "dagar": 1195,
@@ -19,79 +19,71 @@
       "snitt_per_dag": 0.0005892679775718612
     },
     "2022–": {
-      "dagar": 1059,
-      "uppgang": 0.6669758140478499,
-      "snitt_per_dag": 0.0004826576079057787
+      "dagar": 1064,
+      "uppgang": 0.6744822988972132,
+      "snitt_per_dag": 0.0004846136675602519
     }
   },
   "nuvarande": {
-    "dagar": 1059,
-    "uppgang": 0.6669758140478499,
-    "snitt_per_dag": 0.0004826576079057787
+    "dagar": 1064,
+    "uppgang": 0.6744822988972132,
+    "snitt_per_dag": 0.0004846136675602519
   },
   "snittlangd_tidigare": 1421.0,
-  "avverkat_i_tid": 0.745249824067558,
+  "avverkat_i_tid": 0.7487684729064039,
   "ar": {
     "ar": 2026,
-    "utfall_hittills": 0.10007841787162386,
-    "monster_samma_dag": 0.08051998290817286,
+    "utfall_hittills": 0.10503213220105567,
+    "monster_samma_dag": 0.1007393979157627,
     "monster_helar": 0.11400251061916067
   },
   "volatilitet": {
-    "vol_20d": 0.18573286236098754,
-    "vol_100d": 0.1307948923241194,
-    "kvot_20_100": 1.420031463466691,
-    "nedsidesvol_20d": 0.12736122818274614,
-    "nedgang_fran_topp": -0.01816304060224827,
+    "vol_20d": 0.16364557182574394,
+    "vol_100d": 0.13407222542903252,
+    "kvot_20_100": 1.2205777244472253,
+    "nedsidesvol_20d": 0.0848055417783691,
+    "nedgang_fran_topp": -0.013741774139858887,
     "storsta_nedgang_i_trenden": -0.22064733303705653,
-    "vol_60d_nu": 0.1488641773039486,
-    "vol_60d_tidigare_samma_dag": 0.2317246378972285,
+    "vol_60d_nu": 0.14796865774846552,
+    "vol_60d_tidigare_samma_dag": 0.23183004795376302,
     "regim": {
-      "farg": "rod",
+      "farg": "gul",
       "rubrik": {
-        "sv": "Stress / korrektion",
-        "en": "Stress / correction"
+        "sv": "Uppgång med oro",
+        "en": "Rising but unsettled"
       },
       "text": {
-        "sv": "Kursen faller och volatiliteten stiger. Normalt i en bulltrend om det går över inom några veckor – farligt om det består.",
-        "en": "Price falling and volatility rising. Normal in a bull trend if it fades within weeks – dangerous if it persists."
+        "sv": "Kursen stiger men volatiliteten ökar. Sent i en trend kan det tyda på eufori eller instabilitet – håll koll på nedsidan.",
+        "en": "Price rising but volatility increasing. Late in a trend this can signal euphoria or instability – watch the downside."
       },
       "flaggor": [
-        {
-          "sv": "Kraftig ökning: 20 d mer än 30 % över 100 d",
-          "en": "Sharp rise: 20d more than 30% above 100d"
-        },
         {
           "sv": "Lugnt nära toppen sent i trenden – toppar bildas ofta i lugn. Varning om volatiliteten börjar stiga utan nya toppar.",
           "en": "Calm near the high late in the trend – tops often form in calm. Warning if volatility starts rising without new highs."
         }
       ],
-      "kurs_20d": -0.010800677622131327,
-      "kvot_20_100": 1.420031463466691
+      "kurs_20d": 0.04654385392892091,
+      "kvot_20_100": 1.2205777244472253
     }
   },
   "regim": {
-    "farg": "rod",
+    "farg": "gul",
     "rubrik": {
-      "sv": "Stress / korrektion",
-      "en": "Stress / correction"
+      "sv": "Uppgång med oro",
+      "en": "Rising but unsettled"
     },
     "text": {
-      "sv": "Kursen faller och volatiliteten stiger. Normalt i en bulltrend om det går över inom några veckor – farligt om det består.",
-      "en": "Price falling and volatility rising. Normal in a bull trend if it fades within weeks – dangerous if it persists."
+      "sv": "Kursen stiger men volatiliteten ökar. Sent i en trend kan det tyda på eufori eller instabilitet – håll koll på nedsidan.",
+      "en": "Price rising but volatility increasing. Late in a trend this can signal euphoria or instability – watch the downside."
     },
     "flaggor": [
-      {
-        "sv": "Kraftig ökning: 20 d mer än 30 % över 100 d",
-        "en": "Sharp rise: 20d more than 30% above 100d"
-      },
       {
         "sv": "Lugnt nära toppen sent i trenden – toppar bildas ofta i lugn. Varning om volatiliteten börjar stiga utan nya toppar.",
         "en": "Calm near the high late in the trend – tops often form in calm. Warning if volatility starts rising without new highs."
       }
     ],
-    "kurs_20d": -0.010800677622131327,
-    "kvot_20_100": 1.420031463466691
+    "kurs_20d": 0.04654385392892091,
+    "kvot_20_100": 1.2205777244472253
   },
   "arsvis": {
     "1998": 0.10421473186652408,
@@ -122,6 +114,6 @@
     "2023": 0.1559358452919959,
     "2024": 0.056219433933036855,
     "2025": 0.09542316596654055,
-    "2026": 0.10007841787162408
+    "2026": 0.10503213220105567
   }
 }
